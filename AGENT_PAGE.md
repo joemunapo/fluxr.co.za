@@ -1,4 +1,4 @@
-Update, 18 November 2026 (https://github.com/joemunapo/app.fluxr.co.za/issues/81): the agent rules in this copy follow the decisions in that issue. An agent earns on a customer for 2.5 years (30 months). International recharges earn 10% in months 1–6, 5% in months 7–12, 2% in months 13–18, 1% in months 19–24 and 0.5% in months 25–30. Local (South Africa) recharges earn 2%. A customer can be linked to an agent within 48 hours of the customer's first purchase or app registration.
+Update, 18 November 2026 (https://github.com/joemunapo/app.fluxr.co.za/issues/81): the agent rules in this copy follow the decisions in that issue. An agent earns on a customer for 2.5 years (30 months). International recharges earn 10% in months 1–6, 5% in months 7–12, 2% in months 13–18, 1% in months 19–24 and 0.5% in months 25–30. Local (South Africa) recharges earn 2%, 1%, 0.5%, 0.25% and 0.12% in the same five periods (since 21 November 2026). A customer can be linked to an agent within 48 hours of the customer's first purchase or app registration.
 
 Here is the finalized, conversion-optimized copy for both website updates, incorporating all the exact rules from your documentation and backend logic.
 
@@ -10,7 +10,7 @@ Sub-headline: Join the Fluxr Referral Program. Earn ongoing commissions by helpi
 
 [Why Partner With Fluxr? / Benefits Section]Headline: Earn While They Connect
 
-Up to 10% Commission: Earn 10% on international recharges in a customer's first 6 months, then 5%, 2%, 1% and 0.5% for each 6 months that follow. Local (South Africa) recharges earn 2%.
+Up to 10% Commission: Earn 10% on international recharges in a customer's first 6 months, then 5%, 2%, 1% and 0.5% for each 6 months that follow. Local (South Africa) recharges earn 2% in a customer's first 6 months, then 1%, 0.5%, 0.25% and 0.12%.
 
 2.5 Years of Earnings: Keep earning from each customer you bring in for 2.5 years.
 
@@ -83,7 +83,7 @@ Headline: Earn Passive Income with Fluxr.Sub-headline: Join our Referral Program
 Headline: Build a Sustainable Income Stream
 Turn your network into net worth. Our agent program is designed to reward you for every connection you facilitate.
 
-Up to 10% Commission: You earn 10% on international recharges in a customer's first 6 months, then 5%, 2%, 1% and 0.5% for each 6 months that follow. Local (South Africa) recharges earn 2%.
+Up to 10% Commission: You earn 10% on international recharges in a customer's first 6 months, then 5%, 2%, 1% and 0.5% for each 6 months that follow. Local (South Africa) recharges earn 2% in a customer's first 6 months, then 1%, 0.5%, 0.25% and 0.12%.
 
 2.5-Year Earning Period: You keep earning commission on each customer's purchases for 2.5 years (30 months) from their first purchase.
 
