@@ -80,16 +80,16 @@
       <div class="mx-auto max-w-4xl px-4 sm:px-6">
         <p class="mb-3 text-xs font-bold uppercase tracking-[0.06em] text-fluxr-green-dark">Mobile app policy</p>
         <h1 class="mb-3 text-[2rem] font-bold text-fluxr-dark">Fluxr App Privacy Policy</h1>
-        <p class="mb-5 text-sm text-fluxr-gray-500">Last updated: July 5, 2026</p>
+        <p class="mb-5 text-sm text-fluxr-gray-500">Last updated 2 January 2027</p>
         <p class="mb-10 max-w-3xl text-base leading-relaxed text-fluxr-gray-600">
-          This Privacy Policy explains how Fluxr collects, uses, stores, and shares information when you use the Fluxr mobile app, Android package <span class="font-semibold text-fluxr-dark">za.co.fluxr.app</span>, and the API-backed wallet, funding, support, and service transaction features connected to it.
+          This Privacy Policy explains how Fluxr collects, uses, stores, and shares information when you use the Fluxr mobile app for iOS and Android, identified by <span class="font-semibold text-fluxr-dark">za.co.fluxr.app</span>, and the API-backed wallet, funding, support, and service transaction features connected to it.
         </p>
 
         <div class="space-y-4">
           <section class="rounded-2xl border border-fluxr-green/30 bg-fluxr-green/10 p-6">
             <h2 class="mb-2 text-xl font-semibold text-fluxr-dark">1. Who We Are</h2>
             <p class="text-base leading-relaxed text-fluxr-gray-600">
-              Fluxr is operated from Johannesburg, South Africa. For privacy questions, account deletion requests, or data requests, contact us at <a class="font-medium text-fluxr-dark hover:underline" href="mailto:info@fluxr.co.za">info@fluxr.co.za</a> or WhatsApp <a class="font-medium text-fluxr-dark hover:underline" href="https://wa.me/27606360061" target="_blank" rel="noopener noreferrer">+27 60 636 0061</a>.
+              Fluxr (Pty) Ltd operates Fluxr from Johannesburg, South Africa. For privacy questions, account deletion requests, or data requests, contact us at <a class="font-medium text-fluxr-dark hover:underline" href="mailto:info@fluxr.co.za">info@fluxr.co.za</a> or WhatsApp <a class="font-medium text-fluxr-dark hover:underline" href="https://wa.me/27606360061" target="_blank" rel="noopener noreferrer">+27 60 636 0061</a>.
             </p>
           </section>
 
@@ -102,6 +102,7 @@
               <li>Account information such as your name, phone number, optional email address, verification status, OTP activity, login PIN status, and authentication tokens.</li>
               <li>Wallet and transaction information such as balances, transaction references, amounts, statuses, receipts, recipient numbers, notes, voucher funding details, bank eWallet redemption details, crypto deposit references, and service-specific details.</li>
               <li>Service details you submit, including airtime or bundle recipient numbers, meter numbers, smart-card numbers, bill or account references, order references, customer names returned by providers, voucher email addresses, voucher codes, serial numbers, and redemption instructions.</li>
+              <li>Call Home information such as the callback and destination numbers, call time, duration, connection status and charges. We share the numbers with our telephone service providers to connect the call.</li>
               <li>Support information such as issue type, support message, ticket reference, phone and email snapshots, and support channel activity.</li>
               <li>Security and technical information such as IP address, user agent, failed PIN or OTP attempts, daily-limit checks, private security flags, and a hashed device ID when supplied by the app.</li>
               <li>Device feature data when you choose to use it, such as a selected phone number from your contacts, a voucher scan image sent for PIN extraction, locally stored biometric login settings, local session data, and receipt-sharing output created on your device.</li>
@@ -125,7 +126,10 @@
               The app uses internet access to communicate with Fluxr services. If your device supports biometrics, you may enable biometric login or biometric transaction confirmation. Biometric matching is handled by your device; Fluxr does not receive your fingerprint, face scan, or biometric template.
             </p>
             <p class="text-base leading-relaxed text-fluxr-gray-600">
-              Some fields may offer a contact picker so you can choose a recipient number. The app uses the selected number for that form and does not upload your full address book. Voucher scan images are used to extract voucher PIN digits; they are not redeemed by scanning and are not stored by default after processing.
+              You can select a recipient from your contacts. Fluxr uses the number you select to process the request. Contact names used to identify callers stay on your phone. Fluxr does not upload your address book.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-fluxr-gray-600">
+              Voucher scanning is optional. You can type the PIN without sharing a photo. If you use the scanner, Fluxr receives the whole photo you take or select, including any visible PIN and other details. Keep unrelated personal information out of the picture. Scanning fills in the PIN field. You must confirm redemption separately.
             </p>
           </section>
 
@@ -138,7 +142,8 @@
               <li>Telecom, network, voucher, redemption, bill-payment, wallet, and service providers that complete purchases, deposits, lookups, or transfers.</li>
               <li>SMS and OTP providers that deliver verification, login, recovery, or transaction messages.</li>
               <li>CryptoPay and related crypto infrastructure providers when you use USDT BEP20 crypto deposit features.</li>
-              <li>OCR, storage, hosting, monitoring, support, and administration systems that help operate the app and API securely.</li>
+              <li>For voucher scans, Fluxr sends the image through OpenRouter to a provider running Anthropic’s Claude AI to read the PIN. Fluxr requests zero data retention from the AI provider. Fluxr’s own storage period is explained below.</li>
+              <li>Storage, hosting, monitoring, support, and administration systems that help operate the app and API securely.</li>
               <li>Authorities, regulators, courts, or other parties when required by law, fraud prevention, dispute handling, or a business transfer with appropriate notice.</li>
             </ul>
             <p class="mt-4 text-base leading-relaxed text-fluxr-gray-600">
@@ -155,6 +160,9 @@
 
           <section class="rounded-2xl border border-fluxr-gray-100 bg-white p-6">
             <h2 class="mb-2 text-xl font-semibold text-fluxr-dark">7. Retention and Deletion</h2>
+            <p class="mb-4 text-base leading-relaxed text-fluxr-gray-600">
+              Fluxr keeps a private copy of each voucher image sent for reading, linked to your account and the scan result, including when the reader cannot find a PIN. The daily deletion process removes the image and scan record after 30 days. To stop sharing images, enter the PIN manually. You can contact us about an earlier deletion request.
+            </p>
             <p class="mb-4 text-base leading-relaxed text-fluxr-gray-600">
               We keep account, wallet, transaction, provider, support, fraud-prevention, tax, audit, and compliance records for as long as needed to operate Fluxr, resolve disputes, meet legal requirements, and protect users. When information is no longer needed, we delete, anonymize, or securely archive it according to our operational and legal obligations.
             </p>
